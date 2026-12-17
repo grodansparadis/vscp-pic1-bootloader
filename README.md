@@ -25,5 +25,8 @@ hold 0xff. In all other cases the application code will be started.
 
 The application program should start at offset 0x800
 
-Ake Hedman, Grodans Paradis AB
-akhe@grodansparadis.com
+Ake Hedman
+akhe@paradiseofthefrog.com
+
+
+Copyright (C) 2000-2026 Ake Hedman, Grodans Paradis AB - MIT license.
